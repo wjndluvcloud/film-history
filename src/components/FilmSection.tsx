@@ -75,7 +75,10 @@ export function FilmSection({ view, films, canEdit, onShowWatched, onAddFilm, on
             ? films.map((film, index) => <FilmRow key={film.id} film={film} index={index} canEdit={canEdit} onUpdateWatched={onUpdateWatched} onMarkMissed={onMarkMissed} onReturnToWatchlist={onReturnToWatchlist} />)
             : groups.map((group) => (
                 <section className="month-group" key={group.month || 'unscheduled'}>
-                  <div className="month-heading"><h3>{formatMonth(group.month)}</h3><span>{group.films.length} PHIM</span></div>
+                  <div className="month-heading">
+                    <h3>{formatMonth(group.month)} {view === 'watched' && <span>{group.films.length.toString().padStart(2, '0')}</span>}</h3>
+                    {view !== 'watched' && <span>{group.films.length} PHIM</span>}
+                  </div>
                   {group.films.map((film, index) => <FilmRow key={film.id} film={film} index={index} canEdit={canEdit} onUpdateWatched={onUpdateWatched} onMarkMissed={onMarkMissed} onReturnToWatchlist={onReturnToWatchlist} />)}
                 </section>
               ))}

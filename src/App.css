@@ -101,13 +101,13 @@
 .section-heading, .watchlist-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; margin-bottom: 13px; }
 .section-heading .eyebrow, .watchlist-heading .eyebrow { margin-bottom: 5px; }
 .section-heading h2, .watchlist-heading h2 { margin: 0; font-family: 'Noto Serif', Georgia, serif; font-size: 22px; font-weight: 400; }
-.section-heading h2 span { margin-left: 4px; color: var(--muted-soft); font-family: 'Be Vietnam Pro', sans-serif; font-size: 10px; vertical-align: middle; }
+.section-heading h2 span, .month-heading h3 span { margin-left: 4px; color: var(--muted-soft); font-family: 'Be Vietnam Pro', sans-serif; font-size: 10px; vertical-align: middle; }
 .subtle-link { margin-bottom: 3px; color: var(--muted); font-size: 10px; }
 .film-list { border-top: 1px solid var(--line); }
 .month-group + .month-group { margin-top: 16px; }
 .month-heading { display: flex; align-items: baseline; justify-content: space-between; padding: 11px 0 8px; border-bottom: 1px solid var(--line); }
 .month-heading h3 { margin: 0; font-family: 'Noto Serif', Georgia, serif; font-size: 15px; font-weight: 400; text-transform: capitalize; }
-.month-heading span { color: var(--muted-soft); font-size: 8px; font-weight: 700; letter-spacing: 0.08em; }
+.month-heading > span { color: var(--muted-soft); font-size: 8px; font-weight: 700; letter-spacing: 0.08em; }
 .film-row { display: flex; gap: 15px; padding: 15px 0; border-bottom: 1px solid var(--line); animation: enter 380ms ease both; }
 .film-row:nth-child(2) { animation-delay: 45ms; }
 .film-row:nth-child(3) { animation-delay: 90ms; }

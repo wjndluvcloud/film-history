@@ -333,7 +333,7 @@ function App() {
             <section className="welcome-row">
               <div>
                 <p className="eyebrow">{currentDate}</p>
-                <h1>{activeView === 'overview' ? 'Một tháng đầy thước phim.' : navigation.find((item) => item.id === activeView)?.label}</h1>
+                <h1>{activeView === 'overview' ? 'Hành trình cùng những thước phim.' : navigation.find((item) => item.id === activeView)?.label}</h1>
                 <p className="welcome-copy">Chào bạn, đây là câu chuyện điện ảnh của mình.</p>
               </div>
               {isOwner && hasLoaded && <button className="primary-button" disabled={isSaving} onClick={() => openAddFilm()} type="button">
@@ -412,6 +412,7 @@ function App() {
         <AddFilmDialog
           currentDate={currentDate}
           currentMonth={currentMonth}
+          currentYear={today.getFullYear()}
           status={newFilmStatus}
           onStatusChange={setNewFilmStatus}
           onSubmit={addFilm}

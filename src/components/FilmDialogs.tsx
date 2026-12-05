@@ -83,13 +83,14 @@ function RatingField({ initialRating, fullWidth = false }: { initialRating: numb
 type AddFilmDialogProps = {
   currentDate: string
   currentMonth: string
+  currentYear: number
   status: FilmStatus
   onStatusChange: (status: FilmStatus) => void
   onSubmit: FormEventHandler<HTMLFormElement>
   onClose: () => void
 }
 
-export function AddFilmDialog({ currentDate, currentMonth, status, onStatusChange, onSubmit, onClose }: AddFilmDialogProps) {
+export function AddFilmDialog({ currentDate, currentMonth, currentYear, status, onStatusChange, onSubmit, onClose }: AddFilmDialogProps) {
   return (
     <DialogShell titleId="modal-title" onClose={onClose}>
       <div className="modal-heading"><div><p className="eyebrow">THÊM VÀO SỔ TAY</p><h2 id="modal-title">Ghi một bộ phim.</h2></div><button aria-label="Đóng" className="icon-button" onClick={onClose} type="button"><X size={19} /></button></div>
@@ -97,7 +98,7 @@ export function AddFilmDialog({ currentDate, currentMonth, status, onStatusChang
         <label className="form-field full-field">Tên phim<input name="title" onInput={(event) => event.currentTarget.setCustomValidity('')} placeholder="Ví dụ: Before Sunrise" required /></label>
         <div className="form-grid">
           <label className="form-field">Đạo diễn<input name="director" placeholder="Tên đạo diễn" /></label>
-          <label className="form-field">Năm phát hành<input min="1888" max="2100" name="year" placeholder="2024" type="number" /></label>
+          <label className="form-field">Năm phát hành<input defaultValue={currentYear} min="1888" max="2100" name="year" type="number" /></label>
         </div>
         <div className="film-details">
           <label className="form-field">Trạng thái<select onChange={(event) => onStatusChange(event.currentTarget.value as FilmStatus)} name="status" value={status}><option value="watched">Đã xem</option><option value="planned">Muốn xem</option></select></label>
