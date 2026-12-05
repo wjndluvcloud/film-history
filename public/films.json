@@ -1,5 +1,17 @@
 [
   {
+    "id": 31,
+    "title": "Cliff Booth",
+    "director": "David Fincher",
+    "year": 2026,
+    "watchedOn": "05/12/2026",
+    "plannedMonth": "",
+    "rating": 4,
+    "status": "watched",
+    "note": "Nah. It's fucking good. A giai Brad Pitt vẫn có phong độ xuất sắc",
+    "poster": "https://substackcdn.com/image/fetch/$s_!bmU5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F49494215-7d1a-4321-a938-e84af260815d_3000x2000.jpeg"
+  },
+  {
     "id": 30,
     "title": "Conan Ultra 30",
     "director": "Nobuharu Kamanaka",
