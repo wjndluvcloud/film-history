@@ -160,12 +160,12 @@
     "title": "Ebenezer",
     "director": "Ti West",
     "year": 2026,
-    "watchedOn": "",
+    "watchedOn": "01/12/2026",
     "plannedMonth": "11/2026",
-    "rating": 0,
-    "status": "planned",
-    "note": "",
-    "poster": ""
+    "rating": 3,
+    "status": "watched",
+    "note": "\"Christmas\"",
+    "poster": "https://www.paramountplus.com/sneak-peak/wp-content/uploads/2026/11/1920_ebenezer_depp.jpg"
   },
   {
     "id": 16,
